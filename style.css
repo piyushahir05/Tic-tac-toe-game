@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: teal;
+    text-align: center;
+}
+h1{
+    margin-bottom: 5vmin;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content:center ;
+    gap: 1.5vmin;
+}
+.game{
+    height: 60vmin;
+    width:60vmin;
+    display: flex;
+    flex-wrap:wrap ;
+    justify-content:center ;
+    gap: 1.5vmin;
+}
+.box{
+    height:18vmin;
+    width:18vmin;
+    border:none;
+    border-radius: 5px;
+    box-shadow: 0 0 1rem rgb(0,0,0,0.5);
+    font-size: 8vmin;
+    color:brown;
+    background-color: #ffffc7;;
+}
+
+#reset-btn{
+    height:10vmin;
+    width:15vmin;
+    border:none;
+    border-radius: 20px;
+    box-shadow: 0 0 1rem rgb(0,0,0,0.5);
+    background-color: rgba(0, 0, 0, 0.799);
+    color:white;
+
+}
+#new-Game-btn{
+      height:10vmin;
+    width:15vmin;
+    border:none;
+    border-radius: 20px;
+    box-shadow: 0 0 1rem rgb(0,0,0,0.5);
+    background-color: rgba(0, 0, 0, 0.799);
+    color:white;
+}
+.msg-container{
+    height:100vmin;
+    color:goldenrod;
+    font-size: 10vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:4vmin;
+}
+.hide{
+    padding:5vh;
+  
+    display:none;
+}
+/* Style for O player */
+.O-style {
+    color: royalblue; /* You can pick any color, e.g., teal, blue, etc. */
+}
+
+/* Style for X player */
+.X-style {
+    color: crimson;   /* You can change to tomato, red, etc. */
+}
